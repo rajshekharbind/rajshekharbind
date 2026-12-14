@@ -9,7 +9,7 @@
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliowebsitecommit.vercel.app/)
 [![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rajshekhar123/)
 
-`ICPC Asia West Regionalist` · `Jane Street Ascent National Semi-Finalist #57` · `1,000 Concurrent VUs` · `25+ Backend APIs` · `200+ Quantitative Alphas` · `2.3x Latency Improvement`
+`ICPC Asia West Regionalist` · `Jane Street Ascent National Semi-Finalist #57` · `1,000 Concurrent VUs` · `25+ Backend APIs` · `200+ Quantitative Alphas` · `2.3× Latency Improvement`
 
 </div>
 
@@ -37,7 +37,7 @@ Interested in **Backend Engineering, System Design, Distributed Computing, High-
 | **AI / ML / Generative AI** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) · Machine Learning · Deep Learning · LLMs · RAG · LangChain · LangGraph · AI Agents · MCP · FAISS · Sentence Transformers · Computer Vision · Vector Search |
 | **Cloud, IaC & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white) · EC2 · S3 · IAM · VPC · Lambda · API Gateway · CloudFormation · AWS SAM · HashiCorp Packer · Nginx · systemd · CI/CD · GitHub Actions · Jenkins · Linux |
 | **Testing, Monitoring & Security** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) · GoogleTest · Playwright · Postman · k6 · Artillery · OpenTelemetry · Prometheus · Sentry · GDB · WinDbg · ASan · UBSan · Nmap · Nessus · Metasploit |
-| **Quantitative Finance & Security Research** | Black-Scholes-Merton · Analytical Greeks · Implied Volatility · Antithetic Monte Carlo · Binomial Trees · Order Book Microstructure · Alpha Research · Backtesting · Nmap · Nessus · Metasploit |
+| **Quantitative Finance & Security Research** | Black-Scholes-Merton · Analytical Greeks · Implied Volatility · Antithetic Monte Carlo · Binomial Trees · Order Book Microstructure · Alpha Research · Backtesting · Sharpe Ratio · Fitness |
 
 ---
 
@@ -58,19 +58,7 @@ Collaborated with an **8-member engineering team** to architect and ship a horiz
 - **Security:** Integrated OAuth 2.0, JWT access/refresh rotation, RBAC, Cloudflare Turnstile, and HMAC-SHA256 webhook verification.
 - **Observability & Infrastructure:** Integrated OpenTelemetry, Prometheus, Sentry, Docker, Kubernetes HPA, and 2–10 worker replicas.
 
-**Performance & Engineering Metrics**
-
-| Metric | Result |
-|---|---:|
-| Engineering Team | 8 Members |
-| Concurrent Virtual Users | 1,000 |
-| p50 Latency | < 500 ms |
-| p95 Latency | < 800 ms |
-| Error Rate | < 1% |
-| Worker Concurrency | 5 |
-| Worker Replicas | 2–10 |
-| Initial ELO Search Window | ±200 |
-| Match Disconnect Grace Period | 60 Seconds |
+**Performance:** `8-Member Team` · `1,000 Concurrent VUs` · `p50 <500 ms` · `p95 <800 ms` · `<1% Error Rate` · `5 Workers` · `2–10 Replicas` · `±200 ELO Window` · `60s Disconnect Grace`
 
 **Links:** [Live Platform](https://cpduel.dev/) · [Admin Dashboard](https://duel-admin.vercel.app/)
 
@@ -83,7 +71,7 @@ Collaborated with an **8-member engineering team** to architect and ship a horiz
 Building a unified entertainment discovery platform that brings streaming services, music, video, anime, audiobooks, and personal media into one intelligent ecosystem.
 
 - **Universal Identity:** One account and universal profile to discover entertainment across global and regional providers.
-- **Platform Directory:** Pre-seeded directory containing **43+ entertainment services across 6 categories**.
+- **Platform Directory:** Pre-seeded directory containing 43+ entertainment services across 6 categories.
 - **Content Discovery:** OTT & Movies, Music & Audio, Video & Creators, Anime & Animation, Audiobooks & Podcasts, and Personal Media.
 - **Where to Watch & Listen:** Streaming availability with Subscription, Free, Rent, and Buy options.
 - **Official Deep Links:** Direct navigation to official streaming platforms.
@@ -92,20 +80,9 @@ Building a unified entertainment discovery platform that brings streaming servic
 - **Subscription Intelligence:** Subscription tracking and monthly entertainment spending insights.
 - **Credit Wallet:** Usage-based billing for premium AI features.
 
-**Six-Layer Modular Architecture**
+**Architecture:** `6 Layers` · `43+ Entertainment Services` · `6 Content Categories` · `Next.js Frontend` · `FastAPI Backend` · `PostgreSQL 15+` · `Redis 7+` · `LangGraph + MCP`
 
-| Layer | Responsibility | Technologies |
-|---|---|---|
-| 1 | Frontend Web Application | Next.js, React, TypeScript, Tailwind |
-| 2 | API & Gateway | FastAPI, Pydantic v2, SlowAPI |
-| 3 | Core Domain Services | Content, Watchlist, Platforms, Wallet |
-| 4 | AI & Automation | LangGraph, MCP, Playwright |
-| 5 | Database & Cache | PostgreSQL 15+, SQLAlchemy 2.0, Redis 7+ |
-| 6 | External Integrations | TMDB, Spotify, YouTube, Razorpay, Stripe |
-
-**Platform Metrics:** `43+ Entertainment Services` · `6 Categories` · `6 Architecture Layers` · `/api/v1` · `PostgreSQL 15+` · `Redis 7+`
-
-**Link:** [Live Application](https://nexplay-jade.vercel.app/)
+**Links:** [Live Application](https://nexplay-jade.vercel.app/)
 
 ---
 
@@ -126,16 +103,7 @@ A full-stack placement and training management platform designed for colleges an
 - **Caching:** Redis-based caching for performance optimization.
 - **Event-Driven Workflows:** Kafka-based asynchronous event processing.
 
-**Engineering Metrics**
-
-| Metric | Result |
-|---|---:|
-| Backend API Endpoints | 25+ |
-| Database Models | 10+ |
-| Redis Cache Operations | 3+ |
-| Kafka Workflows | 5+ |
-| Backend Framework | Express.js |
-| Database | PostgreSQL |
+**Engineering Metrics:** `25+ API Endpoints` · `10+ Database Models` · `3+ Redis Cache Operations` · `5+ Kafka Workflows`
 
 **Link:** [GitHub Repository](https://github.com/HacktopiaTnp/hackto)
 
@@ -158,15 +126,9 @@ Developed an intelligent agriculture advisory platform combining machine learnin
 - **Backend:** Built REST APIs using FastAPI and Uvicorn.
 - **Conversational State:** Implemented persistent conversation workflows using LangGraph and SQLite checkpointing.
 
-**Machine Learning Dataset & Performance**
+**Crop Model:** `2,200 Dataset Records` · `22 Crop Classes` · `Random Forest` · `99.55% Reported Accuracy`
 
-| Metric | Crop Recommendation | Fertilizer Recommendation |
-|---|---:|---:|
-| Dataset Records | 2,200 | 99 |
-| Classes | 22 Crops | 7 Fertilizers |
-| Reported Accuracy | 99.55% | 95% |
-| Algorithm | Random Forest | Random Forest |
-| Encoding | Numerical Features | One-Hot Encoding |
+**Fertilizer Model:** `99 Dataset Records` · `7 Fertilizer Classes` · `Random Forest + One-Hot Encoding` · `95% Reported Accuracy`
 
 **Datasets:** `crop_recommendation.csv` · `fertilizer_prediction.csv` · `crop_npk_reference.csv`
 
@@ -189,15 +151,7 @@ Developed a secure cloud-based file storage and management platform with authent
 - Designed relational database entities and REST APIs.
 - Developed storage quotas and file management functionality.
 
-**Engineering Metrics**
-
-| Metric | Result |
-|---|---:|
-| Major Workflows | 10+ |
-| Database Entities | 7+ |
-| Backend Framework | Django REST Framework |
-| Background Processing | Celery + Redis |
-| Object Storage | AWS S3 |
+**Engineering Metrics:** `10+ Major Workflows` · `7+ Database Entities` · `Django REST Framework` · `Celery + Redis` · `AWS S3 Storage` · `JWT Authentication`
 
 ---
 
@@ -216,17 +170,7 @@ Developed an Android-based cyber café management application with dedicated wor
 - Used PostgreSQL for relational data management.
 - Integrated Cloudinary for cloud-based image storage.
 
-**Application Architecture**
-
-| Component | Technology |
-|---|---|
-| Android Frontend | Kotlin + Jetpack Compose |
-| Networking | Retrofit |
-| Local Database | Room |
-| Backend | Spring Boot + Kotlin |
-| Database | PostgreSQL |
-| Authentication | JWT + RBAC |
-| Media Storage | Cloudinary |
+**Architecture:** `Kotlin + Jetpack Compose` · `Retrofit` · `Room` · `Spring Boot` · `PostgreSQL` · `JWT + RBAC` · `Cloudinary` · `Release v1.0.0`
 
 **Link:** [GitHub Repository](https://github.com/rajshekharbind/Online-Cyber-Cafe)
 
@@ -234,16 +178,17 @@ Developed an Android-based cyber café management application with dedicated wor
 
 ## Achievements & Competitive Programming
 
-| Achievement | Result |
-|---|---|
-| **ICPC Asia West Regionalist** | Kanpur Rank 65 · Amritapuri Rank 138 · Prelims Rank 368 |
-| **Jane Street Ascent** | National Semi-Finalist · Rank 57 |
-| **WorldQuant BRAIN** | Gold Level · 20,000+ Points · 200+ Alphas |
-| **HFT University Latency Challenge** | 2.3× Latency Reduction |
-| **Zindi IBM Hydropower ML Challenge** | Global Rank 122 |
-| **TnP Hackathon** | Top 10 |
-| **IIIT Gwalior Ideathon** | Finalist |
-| **Open Source** | Contributions to cp-algorithms and IM Arpa Bigint Library |
+**ICPC Asia West Regionals:** `Prelims Rank 368` · `Kanpur Regional Rank 65` · `Amritapuri Regional Rank 138`
+
+**Jane Street Ascent:** `National Semi-Finalist` · `Rank 57`
+
+**WorldQuant BRAIN:** `Gold Level` · `20,000+ Points` · `200+ Alphas` · `2.74 Sharpe` · `1.78 Fitness`
+
+**HFT University Latency Challenge:** `2.3× Latency Reduction`
+
+**Zindi IBM Hydropower ML Challenge:** `Global Rank 122`
+
+**Other Achievements:** `TnP Hackathon Top 10` · `IIIT Gwalior Ideathon Finalist` · `Open-Source Contributions to cp-algorithms and IM Arpa Bigint Library`
 
 ---
 
@@ -258,9 +203,7 @@ Developed an Android-based cyber café management application with dedicated wor
 
 ## Certifications
 
-- Oracle Cloud Infrastructure Generative AI Professional
-- ServiceNow Certified Application Developer (CAD)
-- TryHackMe & TCM Security Hands-On Labs
+`Oracle Cloud Infrastructure Generative AI Professional` · `ServiceNow Certified Application Developer (CAD)` · `TryHackMe & TCM Security Hands-On Labs`
 
 ---
 
