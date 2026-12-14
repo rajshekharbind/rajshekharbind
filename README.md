@@ -153,7 +153,9 @@ Developed a secure cloud-based file storage and management platform with authent
 - Developed storage quotas and file management functionality.
 
 **Engineering Metrics:** `10+ Major Workflows` · `7+ Database Entities` · `Django REST Framework` · `Celery + Redis` · `AWS S3 Storage` · `JWT Authentication`
-**Link:** [GitHub Repository](https://github.com/rajshekharbind/Online-Cyber-Cafe](https://github.com/rajshekharbind/CloudVault)
+
+**Link:** [GitHub Repository](https://github.com/rajshekharbind/CloudVault)
+
 ---
 
 ### 6. [Online Cyber Café Management System](https://github.com/rajshekharbind/Online-Cyber-Cafe) — Android & Backend Application
@@ -177,17 +179,10 @@ Developed an Android-based cyber café management application with dedicated wor
 
 ---
 
-## Achievements & Competitive Programming
+## 🏅 Achievements & Competitive Programming
 
-Smart India Internal Hackathon: 13th Place · 25+ Competing Teams · Led Solution Development & Presentation
-Competitive Programming:
-LeetCode: 450+ Problems Solved · Contest Rating 1664
-Codeforces: 1404 Rating · Specialist
-CodeChef: 1684 Rating
-Coding Competitions:
-AlgoUniversity All India Coding Contest: Finalist.
-Coding Ninjas Contest: Finalist · AIR Below 1000.
-Hacktopia Hackathon: Top 5 among 100+ Teams.
+`Smart India Internal Hackathon — 13th Place` · `25+ Competing Teams` · `Solution Development & Presentation` · `LeetCode — 450+ Problems Solved` · `LeetCode Rating — 1664` · `Codeforces — Specialist (1404)` · `CodeChef Rating — 1684` · `AlgoUniversity All India Coding Contest — Finalist` · `Coding Ninjas Contest — Finalist (AIR < 1000)` · `Hacktopia Hackathon — Top 5 among 100+ Teams`
+
 ---
 
 ## 🚀 Leadership & Community
