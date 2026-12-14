@@ -180,27 +180,34 @@ Developed an Android-based cyber café management application with dedicated wor
 
 ---
 
+
 ## 🏅 Achievements & Competitive Programming
 
-`Smart India Internal Hackathon — 13th Place` · `25+ Competing Teams` · `Solution Development & Presentation` · `LeetCode — 450+ Problems Solved` · `LeetCode Rating — 1664` · `Codeforces — Specialist (1404)` · `CodeChef Rating — 1684` · `AlgoUniversity All India Coding Contest — Finalist` · `Coding Ninjas Contest — Finalist (AIR < 1000)` · `Hacktopia Hackathon — Top 5 among 100+ Teams`
+[Smart India Internal Hackathon — 13th Place](https://github.com/) · `25+ Competing Teams` · [LeetCode — 450+ Problems Solved](https://leetcode.com/u/rajshekhar123/) · [LeetCode Contest Rating — 1664](https://leetcode.com/u/rajshekhar123/) · [Codeforces — Specialist (1404)](https://codeforces.com/profile/rajshekhar.230101098) · [CodeChef Rating — 1684](https://www.codechef.com/users/raju_raj2003) · `AlgoUniversity — Finalist` · `Coding Ninjas — Finalist (AIR < 1000)` · [Hacktopia Hackathon — Top 5 among 100+ Teams](https://github.com/HacktopiaTnp/hackto)
 
 ---
 
-## 🚀 Leadership & Community
+## 🚀 Leadership, Mentorship & Community
 
-`Lead Developer — Web Development Club` · `50+ Club Members` · `36-Hour Bit-by-Bit Hackathon` · `Technical Team Leadership` · `Event Organization` · `Network Lead — Adhyaay` · `Mentored 300+ Students` · `Open Source Contributor` · `College Website Development`
+`Lead Developer` · [Web Development Club](https://github.com/rajshekharbind) · `50+ Club Members` · `36-Hour Bit-by-Bit Hackathon Organizer` · `Technical Team Leadership` · [College Website Development](https://github.com/rajshekharbind) · `Network Lead — Adhyaay` · `Mentored 300+ Students` · [Open Source Contributor](https://github.com/rajshekharbind) · `Technical Community Development`
 
 ---
 
 ## 🏆 Certifications & Recognition
 
-`ServiceNow Certified Application Developer (CAD)` · `Oracle Agentic AI Foundations Associate` · `Oracle Cloud EPM Process Essentials` · `IBM SQL and Relational Databases 101`
+[ServiceNow Certified Application Developer (CAD)](https://www.servicenow.com/) · [Oracle Agentic AI Foundations Associate](https://www.oracle.com/education/) · [Oracle Cloud EPM Process Essentials](https://www.oracle.com/) · [IBM SQL and Relational Databases 101](https://www.ibm.com/)
+
+---
+
+## 💻 Technical Expertise
+
+[Python](https://www.python.org/) · [C++](https://isocpp.org/) · [Java](https://www.java.com/) · [Kotlin](https://kotlinlang.org/) · [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) · [TypeScript](https://www.typescriptlang.org/) · [Django](https://www.djangoproject.com/) · [FastAPI](https://fastapi.tiangolo.com/) · [Node.js](https://nodejs.org/) · [Express.js](https://expressjs.com/) · [React](https://react.dev/) · [Next.js](https://nextjs.org/) · [PostgreSQL](https://www.postgresql.org/) · [MySQL](https://www.mysql.com/) · [MongoDB](https://www.mongodb.com/) · [Redis](https://redis.io/) · [Kafka](https://kafka.apache.org/) · [Docker](https://www.docker.com/) · [Kubernetes](https://kubernetes.io/) · [AWS](https://aws.amazon.com/) · [Machine Learning](https://scikit-learn.org/) · [Deep Learning](https://www.tensorflow.org/) · [LangGraph](https://www.langchain.com/langgraph) · [RAG](https://www.langchain.com/) · [Agentic AI](https://www.langchain.com/)
 
 ---
 
 ## 📚 Currently Learning & Exploring
 
-`Advanced System Design` · `Distributed Systems` · `Backend Architecture` · `High-Performance C++` · `Kubernetes` · `AWS` · `Data Engineering` · `Deep Learning` · `LLMs` · `RAG` · `Agentic AI` · `Competitive Programming`
+`Advanced System Design` · `Distributed Systems` · `Scalable Backend Architecture` · `High-Performance Computing` · `Cloud Infrastructure` · `DevOps & CI/CD` · `Data Engineering` · `Deep Learning` · `Generative AI` · `Agentic AI` · `Competitive Programming`
 
 ---
 
@@ -215,19 +222,5 @@ Developed an Android-based cyber café management application with dedicated wor
 ![GitHub Streak](https://streak-stats.demolab.com?user=rajshekharbind&theme=tokyonight&hide_border=true)
 
 </div>
-
----
-
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-![GitHub Contribution Snake](https://raw.githubusercontent.com/rajshekharbind/rajshekharbind/output/github-contribution-grid-snake.svg)
-
-![GitHub Contribution Snake Dark](https://raw.githubusercontent.com/rajshekharbind/rajshekharbind/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
 ---
 
