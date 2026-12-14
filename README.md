@@ -10,7 +10,7 @@
 [![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rajshekhar123/)
 [![Codeforces](https://img.shields.io/badge/CODEFORCES-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/rajshekhar.230101098)
 [![CodeChef](https://img.shields.io/badge/CODECHEF-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/raju_raj2003)
-`ICPC Asia West Regionalist` · `Jane Street Ascent National Semi-Finalist #57` · `1,000 Concurrent VUs` · `25+ Backend APIs` · `200+ Quantitative Alphas` · `2.3× Latency Improvement`
+
 
 </div>
 
@@ -190,27 +190,15 @@ Coding Ninjas Contest: Finalist · AIR Below 1000.
 Hacktopia Hackathon: Top 5 among 100+ Teams.
 ---
 
-## Leadership & Community
+## 🚀 Leadership & Community
 
-Lead Developer — Web Development Club
--Led a technical community of 50+ members.
--Organized a 36-hour Bit-by-Bit Hackathon.
--Coordinated web development activities and collaborative technical initiatives.
-=Leadership Impact: 50+ Club Members · 36-Hour Hackathon · Technical Team Leadership · Event Organization
-- **Network Lead — Adhyaay:** Guided and mentored 300+ students through technical and academic initiatives.
-- **Open Source & College Development:** Contributed to open-source initiatives, college website development, and technical communities.
+`Lead Developer — Web Development Club` · `50+ Club Members` · `36-Hour Bit-by-Bit Hackathon` · `Technical Team Leadership` · `Event Organization` · `Network Lead — Adhyaay` · `Mentored 300+ Students` · `Open Source Contributor` · `College Website Development`
 
 ---
 
+## 🏆 Certifications & Recognition
 
-
-##Certifications & Recognition
-
-`ServiceNow Certified Application Developer (CAD) — ServiceNow · July 2026
-Oracle Agentic AI Foundations Associate — Oracle · June 2026
-Oracle Cloud EPM Process Essentials — Oracle · January 2026
-SQL and Relational Databases 101 — IBM · April 2025`
----
+`ServiceNow Certified Application Developer (CAD)` · `Oracle Agentic AI Foundations Associate` · `Oracle Cloud EPM Process Essentials` · `IBM SQL and Relational Databases 101`
 
 ## Currently Learning & Exploring
 
