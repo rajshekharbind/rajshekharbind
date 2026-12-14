@@ -42,7 +42,8 @@ Interested in **Backend Engineering, System Design, Distributed Computing, High-
 
 ---
 
-## Featured Projects
+
+## 🚀 Featured Projects
 
 ### 1. [CP Duel](https://cpduel.dev/) — Distributed Real-Time 1v1 Coding & Tournament Platform
 
@@ -195,13 +196,15 @@ Developed an Android-based cyber café management application with dedicated wor
 
 `ServiceNow Certified Application Developer (CAD)` · `Oracle Agentic AI Foundations Associate` · `Oracle Cloud EPM Process Essentials` · `IBM SQL and Relational Databases 101`
 
-## Currently Learning & Exploring
+---
+
+## 📚 Currently Learning & Exploring
 
 `Advanced System Design` · `Distributed Systems` · `Backend Architecture` · `High-Performance C++` · `Kubernetes` · `AWS` · `Data Engineering` · `Deep Learning` · `LLMs` · `RAG` · `Agentic AI` · `Competitive Programming`
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -215,7 +218,7 @@ Developed an Android-based cyber café management application with dedicated wor
 
 ---
 
-## Contribution Activity
+## 🐍 Contribution Activity
 
 <div align="center">
 
@@ -224,5 +227,4 @@ Developed an Android-based cyber café management application with dedicated wor
 </div>
 
 ---
-
 
