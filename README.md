@@ -228,12 +228,18 @@ Developed an Android-based cyber café management application with dedicated wor
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rajshekharbind&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+<!-- GitHub Profile Stats -->
+<img src="https://github-readme-stats.vercel.app/api?username=rajshekharbind&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub Stats" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajshekharbind&layout=compact&theme=tokyonight&hide_border=true)
+<!-- Top Programming Languages -->
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajshekharbind&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=rajshekharbind&theme=tokyonight&hide_border=true)
+<!-- GitHub Contribution Streak -->
+<img src="https://streak-stats.demolab.com?user=rajshekharbind&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
 
 </div>
+
+---
+
 ---
 
