@@ -207,9 +207,22 @@ Developed an Android-based cyber café management application with dedicated wor
 
 ## 📚 Currently Learning & Exploring
 
-`Advanced System Design` · `Distributed Systems` · `Scalable Backend Architecture` · `High-Performance Computing` · `Cloud Infrastructure` · `DevOps & CI/CD` · `Data Engineering` · `Deep Learning` · `Generative AI` · `Agentic AI` · `Competitive Programming`
+<p align="center">
+  <img src="https://img.shields.io/badge/System_Design-FF6B35?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Distributed_Systems-2563EB?style=for-the-badge&logo=serverfault&logoColor=white" />
+  <img src="https://img.shields.io/badge/Backend_Architecture-0F766E?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/High_Performance_Computing-6D28D9?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_Cloud-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/DevOps_&_CI%2FCD-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data_Engineering-00758F?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agentic_AI-10A37F?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Competitive_Programming-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</p>
 
 ---
+
 
 ## 📊 GitHub Statistics
 
