@@ -218,11 +218,14 @@ Developed an Android-based cyber café management application with dedicated wor
 
 ---
 
+
 ## 🐍 Contribution Activity
 
 <div align="center">
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/rajshekharbind/rajshekharbind/output/github-contribution-grid-snake-dark.svg)
+![GitHub Contribution Snake](https://raw.githubusercontent.com/rajshekharbind/rajshekharbind/output/github-contribution-grid-snake.svg)
+
+![GitHub Contribution Snake Dark](https://raw.githubusercontent.com/rajshekharbind/rajshekharbind/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
