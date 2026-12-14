@@ -6,9 +6,10 @@
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raj-shekhar-92012a298/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajshekharbind)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliowebsitecommit.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://animate-portfolio-two.vercel.app/)
 [![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rajshekhar123/)
-
+[![Codeforces](https://img.shields.io/badge/CODEFORCES-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/rajshekhar.230101098)
+[![CodeChef](https://img.shields.io/badge/CODECHEF-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/raju_raj2003)
 `ICPC Asia West Regionalist` · `Jane Street Ascent National Semi-Finalist #57` · `1,000 Concurrent VUs` · `25+ Backend APIs` · `200+ Quantitative Alphas` · `2.3× Latency Improvement`
 
 </div>
@@ -152,7 +153,7 @@ Developed a secure cloud-based file storage and management platform with authent
 - Developed storage quotas and file management functionality.
 
 **Engineering Metrics:** `10+ Major Workflows` · `7+ Database Entities` · `Django REST Framework` · `Celery + Redis` · `AWS S3 Storage` · `JWT Authentication`
-
+**Link:** [GitHub Repository](https://github.com/rajshekharbind/Online-Cyber-Cafe](https://github.com/rajshekharbind/CloudVault)
 ---
 
 ### 6. [Online Cyber Café Management System](https://github.com/rajshekharbind/Online-Cyber-Cafe) — Android & Backend Application
@@ -178,33 +179,37 @@ Developed an Android-based cyber café management application with dedicated wor
 
 ## Achievements & Competitive Programming
 
-**ICPC Asia West Regionals:** `Prelims Rank 368` · `Kanpur Regional Rank 65` · `Amritapuri Regional Rank 138`
-
-**Jane Street Ascent:** `National Semi-Finalist` · `Rank 57`
-
-**WorldQuant BRAIN:** `Gold Level` · `20,000+ Points` · `200+ Alphas` · `2.74 Sharpe` · `1.78 Fitness`
-
-**HFT University Latency Challenge:** `2.3× Latency Reduction`
-
-**Zindi IBM Hydropower ML Challenge:** `Global Rank 122`
-
-**Other Achievements:** `TnP Hackathon Top 10` · `IIIT Gwalior Ideathon Finalist` · `Open-Source Contributions to cp-algorithms and IM Arpa Bigint Library`
-
+Smart India Internal Hackathon: 13th Place · 25+ Competing Teams · Led Solution Development & Presentation
+Competitive Programming:
+LeetCode: 450+ Problems Solved · Contest Rating 1664
+Codeforces: 1404 Rating · Specialist
+CodeChef: 1684 Rating
+Coding Competitions:
+AlgoUniversity All India Coding Contest: Finalist.
+Coding Ninjas Contest: Finalist · AIR Below 1000.
+Hacktopia Hackathon: Top 5 among 100+ Teams.
 ---
 
 ## Leadership & Community
 
-- **Technical Head — IIIT Bhagalpur:** Coordinating technical communities, college initiatives, and engineering events.
-- **Club-in-Charge — Quant Club:** Led workshops on probability, stochastic finance, optimization, algorithms, and low-latency C++.
+Lead Developer — Web Development Club
+-Led a technical community of 50+ members.
+-Organized a 36-hour Bit-by-Bit Hackathon.
+-Coordinated web development activities and collaborative technical initiatives.
+=Leadership Impact: 50+ Club Members · 36-Hour Hackathon · Technical Team Leadership · Event Organization
 - **Network Lead — Adhyaay:** Guided and mentored 300+ students through technical and academic initiatives.
 - **Open Source & College Development:** Contributed to open-source initiatives, college website development, and technical communities.
 
 ---
 
-## Certifications
 
-`Oracle Cloud Infrastructure Generative AI Professional` · `ServiceNow Certified Application Developer (CAD)` · `TryHackMe & TCM Security Hands-On Labs`
 
+##Certifications & Recognition
+
+`ServiceNow Certified Application Developer (CAD) — ServiceNow · July 2026
+Oracle Agentic AI Foundations Associate — Oracle · June 2026
+Oracle Cloud EPM Process Essentials — Oracle · January 2026
+SQL and Relational Databases 101 — IBM · April 2025`
 ---
 
 ## Currently Learning & Exploring
@@ -237,13 +242,4 @@ Developed an Android-based cyber café management application with dedicated wor
 
 ---
 
-<div align="center">
 
-### Building Scalable Systems. Engineering Intelligent Solutions. Solving Real-World Problems.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajshekharbind)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raj-shekhar-92012a298/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliowebsitecommit.vercel.app/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rajshekhar123/)
-
-</div>
